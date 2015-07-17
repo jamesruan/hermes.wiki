@@ -8,7 +8,7 @@ Peer ID is the Identity of each Peer in Hermes. It is used as a key to many asso
 
 ## Format
 
-Peer ID is simply an 160-bit length binary usually present in form of [z85](http://rfc.zeromq.org/spec:32] encoded.
+Peer ID is simply an 160-bit length binary usually present in form of [z85](http://rfc.zeromq.org/spec:32) encoded.
 
 ## Generation
 
