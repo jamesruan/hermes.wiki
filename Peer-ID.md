@@ -14,6 +14,6 @@ Peer ID SHOULD be generated randomly to minimize the chance of collision.
 
 Peer ID is used as key to many associated resources. It represent an unique Peer in the network. There can only be one unique Peer ID in the system at the same time. System should reject the entrance of a second identical Peer ID when the first is ACTIVE at that time.
 
-Peer ID is registered with a Profile ID, which servers as the key to a set of data describing the Peer's ownership.
+Peer ID is registered with a [Profile ID](https://github.com/jamesruan/hermes/wiki/Profile), which servers as the key to a set of data describing the Peer's ownership.
 
-When entering the system, a Peer ID is then associates with an [Addr ID] which represent a set of IP addresses listening by the same hermes process.
+When entering the system, a Peer ID is then associates with an [Addr ID](https://github.com/jamesruan/hermes/wiki/Addr) which represent a set of IP addresses listening by the same hermes process.
