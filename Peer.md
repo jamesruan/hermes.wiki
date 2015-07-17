@@ -1,3 +1,7 @@
+# Peer
+
+A Peer represent a logical unique entity that consists the system by exchanging information to each other. The entity is ACTIVE in the system when it use its Peer ID to register itself online. And un-registering or not responding for a certain period of time will make the entity INACTIVE.
+
 # Peer ID
 
 Peer ID is the Identity of each Peer in Hermes. It is used as a key to many associated resources.
