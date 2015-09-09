@@ -13,3 +13,9 @@ In summary,
 Peers have their identities, which are *believed* to be the identities of their offline entities. However a person does not to identifier his peer to be the orthonym of himself, which is given by his family and is kept as a record in local government. He may choose to use any identifier he likes. Hermes see the identity by using an PeerID. While human named identifier has a quite big chance to name two identities the same identifier, the PeerID is generated randomly and is optimistically believed to be unique.
 
 The mapping of PeerID to Identifier is stored distributed and public accessible.
+
+The mapping can be expressed in following format:
+
+    PeerID:Identifier.
+
+where PeerID is 160 bit binary encoded with z85([implementation](https://github.com/jamesruan/z85)), and Identifier any string without ':' and '.'
