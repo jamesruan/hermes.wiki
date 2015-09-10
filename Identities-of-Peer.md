@@ -22,4 +22,5 @@ The mapping can be expressed in following format:
 
     PeerID:Identifier.
 
-where PeerID is 160 bit binary encoded with z85([implementation](https://github.com/jamesruan/z85)), and Identifier any string without ':' and '.'. If the Identifier would like to use ':' or '.', the whole Identifier SHOULD be quoted by '"'.
+where PeerID is 160 bit binary encoded with z85([implementation](https://github.com/jamesruan/z85)), and Identifier any string without ':' and '.'. If the Identifier would like to use ':' or '.', the whole Identifier SHOULD be quoted by '"'. e.g.
+    PeerID:"Identifier.quoted".
