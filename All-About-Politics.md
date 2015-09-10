@@ -3,7 +3,7 @@ It's not hard to find similar ideas about distributed p2p network sending messag
 How do we see about identities, especially online? How do we see about relaying messages for others. How do we trust each other and what kind of action can be taken to enforce that trust or punish the distrust? Basically, what is the constitution for such a community? By answering those political questions can we cooperate or even collaboration with each other.
 
 ## Doctrines
-Hermes is depend on cooperative nodes owned by peers passing and relaying messages to each other. There are certain ideas that serve's as laws to all peers. 
+Hermes depends on cooperative nodes owned by peers passing and relaying messages to each other. There are certain ideas that serve's as laws to all peers. 
 
 * Nodes that adopt those laws are considered cooperative, otherwise considered adversary.
 * Peers identifier each other through PeerIDs (considered unique) and Identifiers (for each recognition by human). PeerID is traceable only by nodes that the peer using and cooperative nodes for certain applications. Irrelevant nodes should get only the encrypted information.
