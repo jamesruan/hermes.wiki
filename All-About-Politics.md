@@ -11,6 +11,6 @@ Hermes is depend on cooperative nodes owned by peers passing and relaying messag
 
 ## Laws
 
-0. Rules of Hermes should be implemented honestly, meaning sufficient, unmodified, and unchangeable by peers. However parameters of rules is changeable. Peers may use any valid value for any parameters or rules to suit its need.
-1. Peers should use honest implementation of Hermes. There is no way to verify whether or not an honest implementation of Hermes node is running by other peers.
-2. Peers should gain trust of each other by using their nodes serving each other honestly. Offline mutual trust should affect the parameters of credit changing rules but neither the credit changing rules nor the credit values directly.
+1. Rules of Hermes should be implemented honestly, meaning sufficient, unmodified, and unchangeable by peers. However parameters of rules is changeable. Peers may use any valid value for any parameters of rules to suit their need.
+2. Peers should use honest implementation of Hermes. There is no way to verify whether or not an honest implementation of Hermes node is running by other peers.
+3. Peers should gain trust of each other by using their nodes serving each other honestly. Offline mutual trust should affect the parameters of credit changing rules but neither the credit changing rules nor the credit values directly.
