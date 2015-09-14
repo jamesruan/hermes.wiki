@@ -12,9 +12,10 @@ In summary,
 ## Identity
 Peers have their identities, which are *believed* to be the identities of their offline entities. However a person does not to have the identifier of his peer to be the orthonym of himself, which is given by his family and is kept as a record in local government. He may choose to use any identifier he likes (pseudonym).
 
-Note that Hermes is not designed to provide anonymity basically, only pseudonymity, but also not to limit peers applying other method for anonymity. We opt to believe other peer's identity in pseudonym whether it's anonymous or not. See [All About Politics](https://github.com/jamesruan/hermes/wiki/All-About-Politics) for more.
+### Anonymous
+Note that Hermes is not designed to provide anonymity basically, only pseudonymity, but also not to limit peers applying other method for anonymity. It's default that we know each other in pseudonym and we can link locations (nodes) and actions done by each other in a direct way. We opt to believe other peer's identity in pseudonym whether it's anonymous or not. See [All About Politics](https://github.com/jamesruan/hermes/wiki/All-About-Politics) for more.
 
-For peers want anonymity, they can use nodes which proves identity mapping (between normal and anonymous) and hide-identity-promised relay application. Those nodes will serve like the routers in Tor network.
+For anonymity, the linkage of pseudonym to its location and action should be hidden thus making the pseudonym possible identifier for any peer. There will be nodes which proves identity mapping (between normal and anonymous) and hide-identity-promised relay application. Those nodes will serve like the routers in Tor network.
 
 Hermes see the identity by using an PeerID. While human named identifier has a quite big chance to name two identities the same identifier, the PeerID is generated randomly and is optimistically believed to be unique.
 
