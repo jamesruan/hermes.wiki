@@ -2,7 +2,7 @@
 
 Peer is the one of the building blocks of Hermes.
 
-A peer decides what to do with the network (within the boundary of protocols), thus comparing to protocols peers are active part of the network. Because Hermes is an object that exist only in digital network, peers are not necessarily human. They can be any program, any representative of an organization, an living animal (if it can operate the device connecting to Hermes). Reversely, a person or a program is not limited to act as one peer only.
+A peer decides what to do with the network (within the boundary of protocols), thus comparing to protocols peers are active part of the network. Because Hermes is an object that exist only in digital network, peers are not necessarily human. They can be any program, any representative of an organization, a living animal (if it can operate the device connecting to Hermes). Reversely, a person or a program is not limited to act as one peer only.
 
 In summary,
 
@@ -11,6 +11,11 @@ In summary,
 
 ## Identity
 Peers have their identities, which are *believed* to be the identities of their offline entities. However a person does not to have the identifier of his peer to be the orthonym of himself, which is given by his family and is kept as a record in local government. He may choose to use any identifier he likes (pseudonym).
+
+### Life Cycle of Peer's Identity
+
+An identity of peer is ALIVE when first used by that peer. A lock is then set up for this identity for stopping other peer using the same identity intentionally. When the peer are going offline, it can choose to hibernate, in which the link between the identity and the peer is saved. But the hibernation is timed to be forget when the identity-peer relationship ends and the identity is then freed from that peer.
+ 
 
 ### Anonymous
 Note that Hermes is not designed to provide anonymity basically, only pseudonymity, but also not to limit peers applying other method for anonymity. It's default that we know each other in pseudonym and we can link locations (nodes) and actions done by each other in a direct way. We opt to believe other peer's identity in pseudonym whether it's anonymous or not. See [All About Politics](https://github.com/jamesruan/hermes/wiki/All-About-Politics) for more.
