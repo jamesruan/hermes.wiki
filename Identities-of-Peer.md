@@ -14,7 +14,7 @@ Peers have their identities, which are *believed* to be the identities of their 
 
 ### Life Cycle of Peer's Identity
 
-An identity of peer is ALIVE when first used by that peer. A lock is then set up for this identity for stopping other peer using the same identity intentionally. When the peer are going offline, it can choose to hibernate, in which the link between the identity and the peer is saved. But the hibernation is timed to be forget when the identity-peer relationship ends and the identity is then freed from that peer.
+An identity of peer is ALIVE when first used by that peer. A lock is then set up for this identity for stopping other peer using the same identity intentionally. When the peer is about to go offline, it can choose to "hibernate", in which the link between the identity and the peer is saved. But the hibernation is timed to be forgotten, when that happens the identity-peer relationship ends and the identity is then freed from that peer.
  
 
 ### Anonymous
