@@ -17,6 +17,8 @@ Note that Hermes is not designed to provide anonymity basically, only pseudonymi
 
 For anonymity, the linkage of pseudonym to its location and action should be hidden thus making the pseudonym possible identifier for any peer. There will be nodes which proves identity mapping (between normal and anonymous) and hide-identity-promised relay application. Those nodes will serve like the routers in Tor network.
 
+### PeerID
+
 Hermes see the identity by using an PeerID. While human named identifier has a quite big chance to name two identities the same identifier, the PeerID is generated randomly and is optimistically believed to be unique.
 
 The mapping of PeerID to Identifier is stored distributed and public accessible.
