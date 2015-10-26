@@ -10,7 +10,7 @@ Hermes depends on cooperative nodes owned by peers passing and relaying messages
 * Peers unknown to each other is prefer to trust each other only by serving each other and gaining trust.
 * Peers identify each other through PeerIDs (considered unique) and Identifiers (for easy human readable purpose). PeerID is traceable only by nodes that the peer using and by cooperative nodes for certain applications. Irrelevant nodes should get no more than encrypted information.
 * Peers choose their ways of using Hermes independently by choosing different parameters of rules and choosing different applications running on local and/or remote nodes.
-* Peers record each others credits by credit scores. Peers trust each other get bonus and peers distrust each other get penalty. It is advised to offer easy distrust hand hard trust. 
+* Peers record each others credits by credit scores. Peers trust each other get bonus and peers distrust each other get penalty. It is advised to offer easy gaining distrust and hard gaining trust. 
 
 ## Laws
 
